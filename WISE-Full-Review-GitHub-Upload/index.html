@@ -17,6 +17,7 @@ h1{font-size:31px;line-height:1.13;letter-spacing:-.04em;margin:12px 0}p{line-he
 <p class="note">A BEAC Initiative · Private program review</p>
 </main>
 <script>
+(()=>{
 "use strict";
 const parts=["curriculum-1.bin", "curriculum-2.bin"], iv=[171, 106, 254, 140, 76, 94, 65, 100, 251, 30, 95, 103], sessionName="WISE-review-677b4ce47877a3f5";
 const statusEl=document.getElementById("status"),titleEl=document.getElementById("title"),waiting=document.getElementById("waiting"),form=document.getElementById("access"),input=document.getElementById("key"),errorEl=document.getElementById("error"),button=form.querySelector("button");
@@ -51,4 +52,5 @@ async function unlock(k){
 }
 form.addEventListener("submit",e=>{e.preventDefault();unlock(input.value.trim())});
 if(accessKey)unlock(accessKey);else ask();
+})();
 </script></body></html>
